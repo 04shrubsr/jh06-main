@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.pyc
+backend/venv/
+venv/
+#.env for now
+.env.creds
+
+# .csv data
+backend/files/BMS/*.csv
+backend/files/Invisible/*.csv
+backend/files/Meterology/*.csv
+backend/files/Total/*.csv
+# Docker
+*.log
+db_data/
+
+# OS
+.DS_Store
+
+#Secrets (token cache file and config)
+msal_cache.bin
+*.bin
+config.cfg
+
+node_modules/
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules/
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+node_modules
+dist
+.git
+.env
+README.md
+/images

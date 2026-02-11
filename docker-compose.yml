@@ -1,0 +1,55 @@
+services:
+  db:
+    image: postgres:16
+    container_name: building_dashboard_db
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: building_dashboard
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.backend
+    container_name: building_dashboard_backend
+    restart: always
+    depends_on:
+      - db
+    env_file:
+      - backend/.env   # Better than hardcoding DATABASE_URL here
+    ports:
+      - "8000:8000"
+    volumes: 
+      - ./backend:/code  #This is mounting my backend folder into the code folder in the docker container
+
+  automation:
+    build:
+      context: ./backend  # Root directory (can see config.cfg and msal_cache.bin)
+      dockerfile: Dockerfile.automation
+    container_name: email_automation
+    stdin_open: true      # For interactive device code flow
+    tty: true             # For interactive device code flow
+    volumes:
+      - ./config.cfg:/code/config.cfg
+      - ./msal_cache.bin:/code/msal_cache.bin
+      - ./backend/files:/code/files  # ← Add this line
+
+  frontend:
+    build:
+      context: ./frontend
+      target: dev  # Points to the 'dev' stage in the Dockerfile change to prod later!!!!!!
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    environment:
+      - VITE_API_URL=http://localhost:8000
+
+volumes:
+  postgres_data:

@@ -1,0 +1,543 @@
+Bldg ,Building Name,Campus,"Buiding, Land, Monument",Accessible?,Facilities Management Zone,Net Usable Total Area of Rooms (sqm),Gross Internal Area (sqm),"Non-Residential, Residential",Main Heat Source,Number of Heat Meters,Number of Electricity Meters
+100,JAMES WATT NANOFABRICATION CENTRE,Gilmorehill,Building,Accessible,FM ZONE 3,"1,244.28","1,318.94",Non-Residential,DHN,0,0
+101,PEARCE LODGE,Gilmorehill,Building,Inaccessible,FM ZONE 2,275.45,291.98,Non-Residential,DHN,1,0
+102,JAMES WATT BUILDING,Gilmorehill,Building,Accessible,FM ZONE 3,"13,859.54","14,691.11",Non-Residential,DHN,1,2
+103,THOMSON BUILDING,Gilmorehill,Building,Accessible,FM ZONE 2,"2,989.13","3,168.48",Non-Residential,DHN,1,1
+104,MAIN BUILDING,Gilmorehill,Building,Accessible,FM ZONE 2,"27,430.91","29,076.76",Non-Residential,DHN,3,6
+105,MCINTYRE BUILDING,Gilmorehill,Building,Accessible,FM ZONE 2,"1,573.76","1,668.19",Non-Residential,,1,0
+106,MAIN GATEHOUSE-GILMOREHILL,Gilmorehill,Building,Accessible,FM ZONE 2,83.31,88.31,Non-Residential,,1,0
+107,PROFESSORS SQUARE 1,Gilmorehill,Building,Inaccessible,FM ZONE 2,533.00,564.98,Non-Residential,,0,0
+108,PROFESSORS SQUARE 2,Gilmorehill,Building,Inaccessible,FM ZONE 2,541.31,573.79,Non-Residential,,0,0
+109,PROFESSORS SQUARE 3,Gilmorehill,Building,Inaccessible,FM ZONE 2,571.21,605.48,Non-Residential,,0,0
+110,PROFESSORS SQUARE 4,Gilmorehill,Building,Inaccessible,FM ZONE 2,539.55,571.92,Non-Residential,,0,0
+111,PROFESSORS SQUARE 5,Gilmorehill,Building,Inaccessible,FM ZONE 2,604.85,641.14,Non-Residential,,0,0
+112,PROFESSORS SQUARE 6,Gilmorehill,Building,Inaccessible,FM ZONE 2,577.02,611.64,Non-Residential,,0,0
+113,PROFESSORS SQUARE 7,Gilmorehill,Building,Inaccessible,FM ZONE 2,541.58,574.07,Non-Residential,,0,0
+114,PROFESSORS SQUARE 8,Gilmorehill,Building,Inaccessible,FM ZONE 2,546.58,579.37,Non-Residential,,0,0
+115,PROFESSORS SQUARE 9,Gilmorehill,Building,Inaccessible,FM ZONE 2,553.97,587.21,Non-Residential,,0,0
+116,PROFESSORS SQUARE 10,Gilmorehill,Building,Accessible,FM ZONE 2,531.75,563.66,Non-Residential,,0,0
+117,PROFESSORS SQUARE 11,Gilmorehill,Building,Inaccessible,FM ZONE 2,563.53,597.34,Non-Residential,,0,0
+118,PROFESSORS SQUARE 12,Gilmorehill,Building,Accessible,FM ZONE 2,512.95,543.73,Residential,,0,0
+119,PROFESSORS SQUARE 13,Gilmorehill,Building,Inaccessible,FM ZONE 2,609.84,646.43,Non-Residential,,0,0
+120,BOWER BUILDING,Gilmorehill,Building,Accessible,FM ZONE 2,"3,325.27","3,524.79",Non-Residential,DHN,1,1
+121,KELVIN BUILDING,Gilmorehill,Building,Accessible,FM ZONE 2,"11,242.61","11,917.17",Non-Residential,DHN,2,4
+122,ISABELLA ELDER BUILDING,Gilmorehill,Building,Inaccessible,FM ZONE 2,"2,226.38","2,359.96",Non-Residential,DHN,1,0
+123,OTC BUILDING,,Building,Inaccessible,FM ZONE 2,"2,049.00","2,171.94",Non-Residential,,0,0
+124,JOSEPH BLACK BUILDING,Gilmorehill,Building,Accessible,FM ZONE 2,"15,958.51","16,916.02",Non-Residential,DHN,3,3
+125,GRAHAM KERR BUILDING,Gilmorehill,Building,Inaccessible,FM ZONE 1,"5,638.03","5,976.31",Non-Residential,DHN,1,1
+126,DAVIDSON BUILDING,Gilmorehill,Building,Inaccessible,FM ZONE 1,"3,374.91","3,577.40",Non-Residential,DHN,1,1
+127,SIR JAMES BLACK BUILDING,Gilmorehill,Building,Inaccessible,FM ZONE 1,"6,241.11","6,615.58",Non-Residential,DHN,0,0
+128,DUMBARTON ROAD 6-10,Gilmorehill,Building,Accessible,FM ZONE 1,194.77,206.46,Non-Residential,,0,0
+129,ANDERSON COLLEGE,Gilmorehill,Building,Inaccessible,FM ZONE 1,"3,437.34","3,643.58",Non-Residential,,0,0
+132,ENERGY CENTRE,Gilmorehill,Building,Accessible,FM ZONE 2,"1,267.52","1,343.57",Non-Residential,,0,0
+134,CENTRAL RESEARCH FACILITY,Gilmorehill,Building,Accessible,FM ZONE 1,1948.26,2065.1556,Non-Residential,DHN,1,1
+135,WOLFSON RESEARCH FACILITY,,Building,Accessible,FM ZONE 2,346.98,367.80,Non-Residential,DHN,0,0
+136,WOLFSON LINK BUILDING,Gilmorehill,Building,Accessible,FM ZONE 1,"1,663.23","1,763.02",Non-Residential,DHN,1,1
+138,HUNTER MEMORIAL CENOTAPH,,Monument,Accessible,FM ZONE 2,89.00,94.34,Non-Residential,,0,0
+150,GILMOREHILL GATES AND RAILINGS,,Monument,Accessible,FM ZONE 2,0.00,0.00,Non-Residential,,0,0
+151,LORD KELVIN'S SUNDIAL,,Monument,Accessible,FM ZONE 2,1.00,1.06,Non-Residential,,0,0
+152,LION AND UNICORN STAIRCASE,,Monument,Inaccessible,FM ZONE 2,15,15.9,Non-Residential,,0,0
+153,THREE SQUARES GYRATORY (SCULPTURE),,Monument,Accessible,FM ZONE 2,0.00,0.00,Non-Residential,,0,0
+154,DNA (SCULPTURE),,Monument,Accessible,FM ZONE 1,0.00,0.00,Non-Residential,,0,0
+155,TO BE SET & SOWN IN THE GARDEN (BENCHES SCULPTURE),,Monument,Accessible,FM ZONE 4,0.00,0.00,Non-Residential,,0,0
+156,PROF DAVIES STONE URN AMPHORA (THE SQUARE GARDENS),,Monument,Accessible,FM ZONE 2,0.00,0.00,Non-Residential,,0,0
+157,ALMA MATER (SCULPTURE) EAST QUAD,,Monument,Accessible,FM ZONE 2,0.00,0.00,Non-Residential,,0,0
+158,K6 RED TELEPHONE BOX (NORTH FRONT),,Monument,Accessible,FM ZONE 2,0.00,0.00,Non-Residential,,0,0
+159,DIAGRAM OF AN OBJECT (SCULPTURE),,Monument,Accessible,FM ZONE 4,0.00,0.00,Non-Residential,,0,0
+170,WOLFSON MEDICAL SCHOOL BUILDING,Gilmorehill,Building,Accessible,FM ZONE 1,"6,657.24","7,056.67",Non-Residential,DHN,1,1
+171,BHF CARDIOVASCULAR RESEARCH CENTRE,Gilmorehill,Building,Accessible,FM ZONE 1,"5,411.12","5,735.79",Non-Residential,DHN,1,0
+172,SIR GRAEME DAVIES BIOMEDICAL RESEARCH CENTRE,Gilmorehill,Building,Accessible,FM ZONE 1,"6,864.39","7,276.25",Non-Residential,DHN,1,0
+173,JAMES MCCUNE SMITH LEARNING HUB,Gilmorehill,Building,Accessible,FM ZONE 4,"14,363.65","15,225.47",Non-Residential,DHN,1,1
+201,GILMOREHILL HALLS,Gilmorehill,Building,Accessible,FM ZONE 3,"2,894.58","3,068.25",Non-Residential,DHN,1,1
+202,GLASGOW UNIVERSITY UNION,Gilmorehill,Building,Accessible,FM ZONE 3,"4,815.37","5,104.29",Non-Residential,DHN,1,1
+203,RANKINE BUILDING,Gilmorehill,Building,Accessible,FM ZONE 3,"11,172.45","11,842.80",Non-Residential,DHN,1,0
+204,STEVENSON BUILDING,Gilmorehill,Building,Accessible,FM ZONE 4,"6,466.70","6,854.70",Non-Residential,DHN,1,1
+206,SIR CHARLES WILSON BUILDING,Gilmorehill,Building,Accessible,FM ZONE 3,933.50,989.51,Non-Residential,DHN,1,1
+218,OAKFIELD AVENUE 69,,,,,,,,,0,0
+218,OAKFIELD AVENUE 69,,Building,Inaccessible,FM ZONE 3,460.11,487.72,Non-Residential,,1,0
+219,OAKFIELD AVENUE 67,,Building,Inaccessible,FM ZONE 3,394.65,418.33,Non-Residential,,0,0
+220,OAKFIELD AVENUE 65,,,,,,,,,0,0
+220,OAKFIELD AVENUE 65,,Building,Inaccessible,FM ZONE 3,433.90,459.93,Non-Residential,,0,0
+221,OAKFIELD AVENUE 63,,,,,,,,,0,0
+221,OAKFIELD AVENUE 63,,Building,Inaccessible,FM ZONE 3,376.96,399.58,Non-Residential,,0,0
+222,OAKFIELD AVENUE 61,,Building,Inaccessible,FM ZONE 3,390.89,414.34,Non-Residential,,0,0
+223,OAKFIELD AVENUE 59,,Building,Inaccessible,FM ZONE 3,431.77,457.68,Non-Residential,,0,0
+224,OAKFIELD AVENUE 57,,Building,Inaccessible,FM ZONE 3,406.02,430.38,Non-Residential,,0,0
+226,OAKFIELD AVENUE 62,,Building,Inaccessible,FM ZONE 3,264.27,280.13,Non-Residential,,0,0
+227,OAKFIELD AVENUE 64,,Building,Inaccessible,FM ZONE 3,274.10,290.55,Non-Residential,,0,0
+228,OAKFIELD AVENUE 66,,Building,Inaccessible,FM ZONE 3,297.47,315.32,Non-Residential,,0,0
+229,OAKFIELD AVENUE 68,,Building,Inaccessible,FM ZONE 3,198.31,210.21,Non-Residential,,0,0
+230,OAKFIELD AVENUE 70,,Building,Inaccessible,FM ZONE 3,279.14,295.89,Non-Residential,,1,0
+231,OAKFIELD AVENUE 72,,Building,Inaccessible,FM ZONE 3,187.87,199.14,Non-Residential,,0,0
+232,OAKFIELD AVENUE 74,,Building,Inaccessible,FM ZONE 3,198.66,210.5796,Non-Residential,,0,0
+233,OAKFIELD AVENUE 76,,Building,Inaccessible,FM ZONE 3,231.97,245.8882,Non-Residential,,0,0
+234,OAKFIELD AVENUE 78,,Building,Inaccessible,FM ZONE 3,231.97,245.8882,Non-Residential,,1,0
+235,OAKFIELD AVENUE 80,,Building,Inaccessible,FM ZONE 3,177.73,188.3938,Non-Residential,,0,0
+236,UNIVERSITY AVENUE 70,,Building,Inaccessible,FM ZONE 3,392.02,415.5412,Non-Residential,,1,0
+238,UNIVERSITY AVENUE 42,,Building,Inaccessible,FM ZONE 3,392.02,415.5412,Non-Residential,,1,0
+240,SOUTHPARK AVENUE 73,,Building,Inaccessible,FM ZONE 3,249.26,264.2156,Non-Residential,,1,0
+241,SOUTHPARK AVENUE 71,,Building,Inaccessible,FM ZONE 3,272.14,288.47,Non-Residential,,1,0
+242,SOUTHPARK AVENUE 69,,Building,Inaccessible,FM ZONE 3,239.42,253.79,Non-Residential,,0,0
+243,SOUTHPARK AVENUE 67,,Building,Inaccessible,FM ZONE 3,313.63,332.45,Non-Residential,,0,0
+244,SOUTHPARK AVENUE 65,,Building,Inaccessible,FM ZONE 3,240.79,255.24,Non-Residential,,0,0
+251,SOUTHPARK HOUSE,,Building,Inaccessible,FM ZONE 3,881.64,934.54,Non-Residential,,0,0
+253,IVY LODGE,Gilmorehill,Building,Inaccessible,FM ZONE 3,250.40,265.42,Non-Residential,DHN,0,0
+254,GIBSON STREET 63,Residencies,Building,Inaccessible,FM ZONE 3,318.68,337.80,Residential,,1,0
+264,GIBSON STREET 85 FLATS,Residencies,Building,Inaccessible,FM ZONE 3,318.68,337.80,Residential,,1,0
+264,GIBSON STREET 85 FLATS,Residencies,,,,,,,,0,0
+265,GIBSON STREET 89 FLATS,Residencies,Building,Inaccessible,FM ZONE 3,459.67,487.25,Residential,,1,0
+265,GIBSON STREET 89 FLATS,Residencies,,,,,,,,0,0
+266,FLORENTINE HOUSE,Gilmorehill,Building,Accessible,FM ZONE 3,352.98,374.16,Non-Residential,,0,0
+268,EXTERNAL STORAGE CABIN 1,,Building,Inaccessible,FM ZONE 3,26.1,27.666,Non-Residential,,0,0
+271,FRASER BUILDING,Gilmorehill,Building,Accessible,FM ZONE 4,"4,640.05","4,918.45",Non-Residential,DHN,2,1
+272,MCMILLAN READING ROOM,Gilmorehill,Building,Accessible,FM ZONE 4,"1,468.81","1,556.94",Non-Residential,DHN,1,1
+280,UNIVERSITY GARDENS 1,Gilmorehill,Building,Inaccessible,FM ZONE 4,569.03,603.17,Non-Residential,,2,0
+281,UNIVERSITY GARDENS 2,Gilmorehill,Building,Inaccessible,FM ZONE 4,580.71,615.55,Non-Residential,,0,0
+282,UNIVERSITY GARDENS 3,Gilmorehill,Building,Inaccessible,FM ZONE 4,554.05,587.29,Non-Residential,,0,0
+283,UNIVERSITY GARDENS 4,Gilmorehill,Building,Inaccessible,FM ZONE 4,640.75,679.20,Non-Residential,,0,0
+284,UNIVERSITY GARDENS 5,Gilmorehill,Building,Inaccessible,FM ZONE 4,607.10,643.53,Non-Residential,,0,0
+285,UNIVERSITY GARDENS 6,Gilmorehill,Building,Inaccessible,FM ZONE 4,606.11,642.48,Non-Residential,,0,0
+286,UNIVERSITY GARDENS 7,Gilmorehill,Building,Inaccessible,FM ZONE 4,656.52,695.91,Non-Residential,,0,0
+287,UNIVERSITY GARDENS 8,Gilmorehill,Building,Inaccessible,FM ZONE 4,559.76,593.35,Non-Residential,,0,0
+288,UNIVERSITY GARDENS 9,Gilmorehill,Building,Inaccessible,FM ZONE 4,493.74,523.36,Non-Residential,,0,0
+289,UNIVERSITY GARDENS 10,Gilmorehill,Building,Inaccessible,FM ZONE 4,520.69,551.93,Non-Residential,,0,0
+290,UNIVERSITY GARDENS 12,Gilmorehill,Building,Inaccessible,FM ZONE 4,645.31,684.03,Non-Residential,,0,0
+291,UNIVERSITY GARDENS 14,Gilmorehill,Building,Inaccessible,FM ZONE 4,714.01,756.85,Non-Residential,,0,0
+292,GEORGE SERVICE HOUSE,,,,,,,,,0,0
+292,GEORGE SERVICE HOUSE,,Building,Inaccessible,FM ZONE 4,548.82,581.75,Non-Residential,DHN,0,0
+293,HETHERINGTON HOUSE,,Building,Inaccessible,FM ZONE 4,380.54,403.37,Non-Residential,DHN,1,0
+295,BOYD ORR BUILDING,Gilmorehill,Building,Accessible,FM ZONE 4,"11,544.45","12,237.12",Non-Residential,DHN,1,0
+296,MOLEMA/GREGORY BUILDING,Gilmorehill,Building,Accessible,FM ZONE 4,"4,704.88","4,987.17",Non-Residential,DHN,1,2
+297,SIR ALEXANDER STONE BUILDING,Gilmorehill,Building,Accessible,FM ZONE 3,"2,619.02","2,776.16",Non-Residential,DHN,1,0
+298,QUEEN MARGARET UNION,Gilmorehill,Building,Accessible,FM ZONE 3,"3,928.40","4,164.10",Non-Residential,DHN,1,1
+299,SIR ALWYN WILLIAMS BUILDING,Gilmorehill,Building,Accessible,FM ZONE 3,"2,245.26","2,379.98",Non-Residential,DHN,1,0
+300,LILYBANK GARDENS 17,Gilmorehill,Building,Accessible,FM ZONE 3,366.13,388.10,Non-Residential,,1,0
+301,LILYBANK GARDENS 16,Gilmorehill,Building,Accessible,FM ZONE 3,360.96,382.62,Non-Residential,,0,0
+302,LILYBANK GARDENS 15,Gilmorehill,Building,Accessible,FM ZONE 3,275.23,291.74,Non-Residential,,0,0
+303,LILYBANK GARDENS 14,Gilmorehill,Building,Inaccessible,FM ZONE 3,277.86,294.53,Non-Residential,,0,0
+304,LILYBANK GARDENS 13,Gilmorehill,Building,Inaccessible,FM ZONE 3,294.05,311.69,Non-Residential,,0,0
+305,LILYBANK GARDENS 12,Gilmorehill,Building,Inaccessible,FM ZONE 3,297.53,315.38,Non-Residential,,0,0
+306,LILYBANK GARDENS 11,Gilmorehill,Building,Inaccessible,FM ZONE 3,271.92,288.24,Non-Residential,,0,0
+307,LILYBANK GARDENS 10,Gilmorehill,Building,Inaccessible,FM ZONE 3,297.75,315.62,Non-Residential,,0,0
+308,LILYBANK GARDENS 9,Gilmorehill,Building,Inaccessible,FM ZONE 3,283.07,300.05,Non-Residential,,0,0
+309,LILYBANK GARDENS 8,Gilmorehill,Building,Inaccessible,FM ZONE 3,274.22,290.67,Non-Residential,,0,0
+310,LILYBANK GARDENS 7,Gilmorehill,Building,Inaccessible,FM ZONE 3,282.26,299.20,Non-Residential,,0,0
+311,LILYBANK GARDENS 6,Gilmorehill,Building,Inaccessible,FM ZONE 3,292.57,310.12,Non-Residential,,0,0
+312,LILYBANK GARDENS 5,Gilmorehill,Building,Inaccessible,FM ZONE 3,285.41,302.53,Non-Residential,,0,0
+313,LILYBANK GARDENS 4,Gilmorehill,Building,Inaccessible,FM ZONE 3,255.94,271.30,Non-Residential,,0,0
+314,LILYBANK GARDENS 3,Gilmorehill,Building,Inaccessible,FM ZONE 3,339.80,360.19,Non-Residential,,1,0
+315,LILYBANK GARDENS 2,Gilmorehill,Building,Inaccessible,FM ZONE 3,357.13,378.56,Non-Residential,,1,0
+316,LILYBANK GARDENS 1,Gilmorehill,Building,Inaccessible,FM ZONE 3,366.76,388.77,Non-Residential,,1,0
+320,LILYBANK HOUSE,Gilmorehill,Building,Accessible,FM ZONE 3,"1,077.80","1,142.47",Non-Residential,,1,0
+322,40 Bute Gardens (Previously ADAM SMITH BUILDING),Gilmorehill,Building,Inaccessible,FM ZONE 4,"5,784.94","6,132.04",Non-Residential,DHN,1,0
+323,SAUGHFIELD BUILDING,,Building,Accessible,FM ZONE 4,900.80,954.85,Non-Residential,,0,0
+324,HUNTERIAN ART GALLERY,Gilmorehill,Building,Accessible,FM ZONE 4,"2,712.05","2,874.77",Non-Residential,DHN,0,0
+326,UNIVERSITY LIBRARY,Gilmorehill,Building,Accessible,FM ZONE 4,"22,101.51","23,427.60",Non-Residential,DHN,1,2
+327,CENTRE FOR COGNITIVE NEUROIMAGING (CCNI),Gilmorehill,Building,Accessible,FM ZONE 3,480.90,509.75,Non-Residential,,1,0
+328,HILLHEAD STREET 68,Gilmorehill,Building,Inaccessible,FM ZONE 3,0.00,0.00,Non-Residential,,1,0
+329,HILLHEAD STREET 66,Gilmorehill,Building,Inaccessible,FM ZONE 3,0.00,0.00,Non-Residential,,1,0
+330,HILLHEAD STREET 64,Gilmorehill,Building,Inaccessible,FM ZONE 3,0.00,0.00,Non-Residential,,1,0
+332,HILLHEAD STREET 54-68 (PSYCHOLOGY),Gilmorehill,Building,Inaccessible,FM ZONE 3,"5,031.09","5,332.96",Non-Residential,,1,0
+333,HILLHEAD STREET 60,Gilmorehill,Building,Inaccessible,FM ZONE 3,0.00,0.00,Non-Residential,,1,0
+334,HILLHEAD STREET 58,Gilmorehill,Building,Inaccessible,FM ZONE 3,0.00,0.00,Non-Residential,,1,0
+335,HILLHEAD STREET 56,Gilmorehill,Building,Inaccessible,FM ZONE 3,0.00,0.00,Non-Residential,,0,0
+336,"HILLHEAD STREET 54-(ENTRANCE CLOSE TO FORMER FLATS A,B,C)",Gilmorehill,Building,Inaccessible,FM ZONE 3,5.66,6.00,Non-Residential,,1,0
+337,SMLC TEACHING ANNEX (52 HILLHEAD ST),Gilmorehill,Building,Inaccessible,FM ZONE 3,236.58,250.77,Non-Residential,,1,0
+338,HILLHEAD STREET 50 - FLATS COMMON ENTRANCE,Gilmorehill,Building,Inaccessible,FM ZONE 3,22.12,23.45,Residential,,1,0
+339,GREAT GEORGE STREET 73,,Building,Inaccessible,FM ZONE 3,512.86,543.63,Non-Residential,,1,0
+340,GREAT GEORGE STREET 79 - FLATS COMMON ENTRANCE,,Building,Inaccessible,FM ZONE 3,121.30,128.58,Residential,,0,0
+341,GREAT GEORGE STREET 81 - COMMON - Accommodation services,,Building,Inaccessible,FM ZONE 3,210.00,222.60,Residential,,1,0
+345,HETHERINGTON BUILDING,Gilmorehill,Building,Accessible,FM ZONE 3,"2,561.91","2,715.62",Non-Residential,DHN,1,0
+348,BUTE GARDENS 25-29,,Building,Inaccessible,FM ZONE 3,"1,245.62","1,320.36",Non-Residential,,1,0
+349,BUTE GARDENS 26,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Non-Residential,,0,0
+350,BUTE GARDENS 27,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Non-Residential,,0,0
+351,BUTE GARDENS 28,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Non-Residential,,0,0
+352,BUTE GARDENS 29,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Non-Residential,,1,0
+400,SOUTHPARK TERRACE 15 - RC CHAPLAINCY (TURNBULL HALL),,Building,Inaccessible,FM ZONE 3,138.92,147.26,Non-Residential,,0,0
+403,SOUTHPARK TERRACE 12,,,,,,,,,0,0
+403,SOUTHPARK TERRACE 12,,Buinaccelding,Issible,FM ZONE 3,340.11,360.52,Non-Residential,,1,0
+404,SOUTHPARK TERRACE 11,,Building,Inaccessible,FM ZONE 3,339.36,359.72,Non-Residential,,1,0
+404,SOUTHPARK TERRACE 11,,,,,,,,,0,0
+405,SOUTHPARK TERRACE 10 Low Level Comm Supply,,,,,,,,,0,0
+405_a,SOUTHPARK TERRACE 10A,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+405_b,SOUTHPARK TERRACE 10B,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+405_c,SOUTHPARK TERRACE 10C,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+405_d,SOUTHPARK TERRACE 10D,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+406,SOUTHPARK TERRACE 9 Communal Supply,,,,,,,,,0,0
+406_a,SOUTHPARK TERRACE 9A,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+406_b,SOUTHPARK TERRACE 9B,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+406_c,SOUTHPARK TERRACE 9C,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+406_d,SOUTHPARK TERRACE 9D,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+407_a,SOUTHPARK TERRACE 8 A,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+407_c,SOUTHPARK TERRACE 8 C,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+407_d,SOUTHPARK TERRACE 8 D,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+407_b,SOUTHPARK TERRACE 8 B,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+407,SOUTHPARK TERRACE 8 LAUNDRY,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+410_c,SOUTHPARK TERRACE 5C,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+410_d,SOUTHPARK TERRACE 5D,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+410_b,SOUTHPARK TERRACE 5B,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+410_a,SOUTHPARK TERRACE 5A,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+411,SOUTHPARK TERRACE 4 Low Level supply,,,,,,,,,0,0
+411_b,SOUTHPARK TERRACE 4B,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+411_d,SOUTHPARK TERRACE 4D,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+411_c,SOUTHPARK TERRACE 4C,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+411_a,SOUTHPARK TERRACE 4A,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+412,SOUTHPARK TERRACE Comm Supply 3Li,,,,,,,,,0,0
+412_d,SOUTHPARK TERRACE 3D,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+412_a,SOUTHPARK TERRACE 3A,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+412_c,SOUTHPARK TERRACE 3C,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+412_b,SOUTHPARK TERRACE 3B,,Building,Inaccessible,FM ZONE 3,0.00,0.00,Residential,,1,0
+413,SOUTHPARK TERRACE 2 Low Level Supply,,,,,,,,,0,0
+413_c,"SOUTHPARK TERRACE 2 (2-5,8-12) - 100 BEDSPACES 2C",,Building,Inaccessible,FM ZONE 3,"3,024.02","3,024.02",Residential,,1,0
+413_a,"SOUTHPARK TERRACE 2 (2-5,8-12) - 100 BEDSPACES 2A",,Building,Inaccessible,FM ZONE 3,"3,024.02","3,024.02",Residential,,1,0
+413_b,"SOUTHPARK TERRACE 2 (2-5,8-12) - 100 BEDSPACES 2B",,Building,Inaccessible,FM ZONE 3,"3,024.02","3,024.02",Residential,,1,0
+413_d,"SOUTHPARK TERRACE 2 (2-5,8-12) - 100 BEDSPACES 2D",,Building,Inaccessible,FM ZONE 3,"3,024.02","3,024.02",Residential,,1,0
+437,HILLHEAD STREET 38 - FLATS COMMON ENTRANCE,Gilmorehill,Building,Inaccessible,FM ZONE 3,940.00,940.00,Residential,,0,0
+440,HILLHEAD STREET 28,Gilmorehill,Building,Inaccessible,FM ZONE 3,425.16,450.67,Non-Residential,,0,0
+502,HORSLETHILL ROAD 1,,Building,Inaccessible,FM ZONE 3,546.71,579.51,Non-Residential,,0,0
+503,OBSERVATORY ROAD 124,,,,,,,,,0,0
+503,OBSERVATORY ROAD 124,,Building,Inaccessible,FM ZONE 3,508.21,538.70,Non-Residential,,0,0
+505,THURSO STREET 13,Gilmorehill,Building,Inaccessible,FM ZONE 1,"3,545.06","3,757.76",Non-Residential,,1,0
+507,DUMBARTON ROAD ANNEX,Gilmorehill,Building,Accessible,FM ZONE 1,"1,801.36","1,909.44",Non-Residential,,1,0
+510,ST ANDREWS BUILDING,Gilmorehill,Building,Accessible,FM ZONE 4,"12,855.00","13,626.30",Non-Residential,,1,0
+600,PAVILION CARETAKER'S HOUSE,Garscube,Building,Inaccessible,FM ZONE 5,130.50,138.33,Residential,,0,0
+601,HOME FARM BUILDING 1 (DERELICT),Garscube,Building,Inaccessible,FM ZONE 5,216.60,229.60,Non-Residential,,0,0
+603,GARDENERS HOUSE,Garscube,Building,Inaccessible,FM ZONE 5,159.50,169.07,Residential,,0,0
+604,AVIARIES 1,Garswcube,Building,Inaccessible,FM ZONE 5,37.02,39.24,Non-Residential,,0,0
+605,CR UK EXTERNAL STORE,Garscube,Building,Accessible,FM ZONE 5,412.10,436.83,Non-Residential,,0,0
+609,AVIARIES 2,Garscube,Building,Inaccessible,FM ZONE 5,37.02,39.24,Non-Residential,,0,0
+614,BSU BUILDING 1,Garscube,Building,Accessible,FM ZONE 5,369.99,392.19,Non-Residential,,0,0
+615,WOLFSON WOHL CANCER RESEARCH CENTRE,Garscube,Building,Accessible,FM ZONE 5,"3,631.09","3,848.96",Non-Residential,,0,0
+616,BSU BUILDING 3,Garscube,Building,Accessible,FM ZONE 5,"1,429.40","1,515.16",Non-Residential,,0,0
+617,CR-UK BUILDING,Garscube,Building,Accessible,FM ZONE 5,"6,408.67","6,793.19",Non-Residential,,1,0
+619,GREENHOUSE,Garscube,Building,Accessible,FM ZONE 5,32.00,33.92,Non-Residential,,0,0
+621,HOME FARM BUILDING 2,Garscube,Building,Inaccessible,FM ZONE 5,693.01,734.59,Non-Residential,,1,0
+623,ISOLATION UNIT,Garscube,Building,Accessible,FM ZONE 5,213.95,226.79,Non-Residential,,0,0
+626,JAMES NEIL TENNIS PAVILION,,Building,Inaccessible,FM ZONE 5,181.70,192.60,Non-Residential,,0,0
+628,FLAM STORE 1,Garscube,Building,Accessible,FM ZONE 5,25.50,27.03,Non-Residential,,0,0
+630,NORTH LODGE,,Building,Accessible,FM ZONE 5,68.33,72.43,Residential,,0,0
+631,GARSCUBE GATES AND RAILINGS,,Building,Accessible,FM ZONE 5,0.00,0.00,Non-Residential,,0,0
+632,ALASTAIR CURRIE BUILDING,Garscube,Building,Accessible,FM ZONE 5,"1,036.05","1,098.21",Non-Residential,,0,0
+633,Switchback 2,Garscube,Building,Accessible,FM ZONE 5,621.47,658.76,Non-Residential,,1,0
+634,GARSCUBE GATEHOUSE,Garscube,Building,Accessible,FM ZONE 5,95.57,101.30,Non-Residential,,0,0
+636,SMALL ANIMAL HOSPITAL,Garscube,Building,Accessible,FM ZONE 5,"4,063.26","4,307.06",Non-Residential,,0,0
+638,LADY CAMPBELL BRIDGE,,Building,Accessible,FM ZONE 5,212.00,224.72,Non-Residential,,0,0
+700,GARSCUBE ESTATES OFFICE 1,,Building,Inaccessible,FM ZONE 5,36.20,38.37,Non-Residential,,1,0
+701,EXERCISE UNIT,,Building,Accessible,FM ZONE 5,794.65,842.33,Non-Residential,,0,0
+706,VET RESEARCH FACILITY-EXTENSION BLOCK,Garscube,Building,Accessible,FM ZONE 5,"1,593.64","1,689.26",Non-Residential,,1,0
+708,WEIPERS EQUINE CENTRE,Garscube,Building,Accessible,FM ZONE 5,"2,164.20","2,294.05",Non-Residential,,0,0
+709,WEIPERS STABLE BLOCK 1,,Building,Accessible,FM ZONE 5,319.70,338.88,Non-Residential,,0,0
+710,MCCALL BUILDING,Garscube,Building,Accessible,FM ZONE 5,"2,926.05","3,101.61",Non-Residential,,0,0
+711,SOUTH LODGE,Garscube,Building,Accessible,FM ZONE 5,76.60,81.20,Residential,,0,0
+712,THE BYRE,,Building,Accessible,FM ZONE 5,"1,047.50","1,110.35",Non-Residential,,0,0
+714,MARY STEWART BUILDING,Garscube,Building,Accessible,FM ZONE 5,"2,461.23","2,608.90",Non-Residential,,0,0
+715,GALLOWAY BUILDING,Garscube,Building,Inaccessible,FM ZONE 5,672.89,713.26,Non-Residential,,0,0
+716,SUB-STATION AT ISLAY ROAD,,Building,Accessible,FM ZONE 5,39.80,42.19,Non-Residential,,0,0
+717,IAN BOTHAM BUILDING,Garscube,Building,Inaccessible,FM ZONE 5,323.27,342.67,Non-Residential,,0,0
+718,JARRETT BUILDING,Garscube,Building,Inaccessible,FM ZONE 5,"4,083.91","4,328.94",Non-Residential,,0,0
+719,HENRY WELLCOME BUILDING,Garscube,Building,Accessible,FM ZONE 5,"3,188.33","3,379.63",Non-Residential,,0,0
+720,SIR MICHAEL STOKER BUILDING,Garscube,Building,Accessible,FM ZONE 5,"3,256.87","3,452.28",Non-Residential,,0,0
+721,WELLCOME SURGICAL INST VRF,Garscube,Building,Inaccessible,FM ZONE 5,938.38,994.68,Non-Residential,,0,0
+722,WEIPERS STABLE BLOCK 2,,Building,Accessible,FM ZONE 5,320.00,339.20,Non-Residential,,0,0
+723,SUB-STATION AT WSI,,Building,Accessible,FM ZONE 5,41.10,43.57,Non-Residential,,0,0
+724,URQUHART BUILDING,Garscube,Building,Inaccessible,FM ZONE 5,919.83,975.02,Non-Residential,,0,0
+725,MRI FACILITY,Garscube,Building,Inaccessible,FM ZONE 5,324.33,343.79,Non-Residential,,0,0
+729,MCROBERT WING,Garscube,Building,Inaccessible,FM ZONE 5,519.37,550.53,Non-Residential,,0,0
+733,GARSCUBE ESTATES OFFICE 2,,Building,Accessible,FM ZONE 5,166.68,176.68,Non-Residential,,1,0
+770,GARSCUBE SPORTS PAVILION,Garscube,Building,Accessible,FM ZONE 5,"1,929.86","2,045.65",Non-Residential,,1,0
+771,GARSCUBE MAINTENANCE BUILDING,Garscube,Building,Accessible,FM ZONE 5,217.55,230.60,Non-Residential,,1,0
+800,WOLFSON HALL-A BLOCK,Residencies,Building,Inaccessible,FM ZONE 5,"1,195.00","1,195.00",Residential,,0,0
+801,WOLFSON HALL-B BLOCK,Residencies,Building,Inaccessible,FM ZONE 5,"1,200.00","1,200.00",Residential,,0,0
+802,WOLFSON HALL-C BLOCK,Residencies,Building,Inaccessible,FM ZONE 5,800.00,800.00,Residential,,0,0
+803,WOLFSON HALL-D BLOCK,Residencies,Building,Inaccessible,FM ZONE 5,615.00,615.00,Residential,,0,0
+804,WOLFSON HALL-E BLOCK,Residencies,Building,Inaccessible,FM ZONE 5,"1,170.00","1,170.00",Residential,,0,0
+805,WOLFSON HALL-AMENITY BLOCK,Residencies,Building,Inaccessible,FM ZONE 5,125.00,125.00,Residential,,0,0
+806,KELVIN CONFERENCE CENTRE,,Building,Accessible,FM ZONE 5,360.00,381.60,Non-Residential,,0,0
+808,DRYNOCH PLACE 5/7 - STORE,,Building,Accessible,FM ZONE 5,812.01,860.73,Non-Residential,,1,0
+809,WOLFSON HALL-HOUSE 17,Residencies,Building,Inaccessible,FM ZONE 5,68.00,68.00,Residential,,1,0
+810,LIBRARY STORE,,Building,Accessible,FM ZONE 5,"1,256.73","1,332.13",Non-Residential,,0,0
+811,QUEEN MARGARET HALL-COMMON SERVICES BLOCK 55,,Building,Accessible,FM ZONE 5,"12,544.00","12,544.00",Residential,,0,0
+812,WOLFSON HALL-HOUSE 15,Residencies,Building,Inaccessible,FM ZONE 5,49.00,49.00,Residential,,0,0
+813,WOLFSON HALL-HOUSE 16,Residencies,Building,Inaccessible,FM ZONE 5,120.00,120.00,Residential,,0,0
+814,WOLFSON HALL-FLAT E BLOCK WEST,Residencies,Building,Inaccessible,FM ZONE 5,36.00,36.00,Residential,,0,0
+815,WOLFSON HALL-FLAT E BLOCK EAST,Residencies,Building,Inaccessible,FM ZONE 5,36.00,36.00,Residential,,0,0
+816,WOLFSON HALL-FLAT D UPPER,Residencies,Building,Inaccessible,FM ZONE 5,44.00,44.00,Residential,,0,0
+817,WOLFSON HALL-FLAT D BLOCK GROUND,Residencies,Building,Inaccessible,FM ZONE 5,44.00,44.00,Residential,,0,0
+819,WOLFSON HALL-FLAT C UPPER,Residencies,Building,Inaccessible,FM ZONE 5,44.00,44.00,Residential,,0,0
+821,OAKBANK BLOCK 5 - UNIT 3,,Building,Accessible,FM ZONE 5,172.00,182.32,Non-Residential,,0,0
+822,BLOCK 7 - KELVIN CAMPUS,,Building,Accessible,FM ZONE 5,232.00,245.92,Non-Residential,,0,0
+823,WOLFSON HALL-FLAT C GROUND,Residencies,Building,Inaccessible,FM ZONE 5,44.00,44.00,Residential,,0,0
+824,WOLFSON HALL-FLAT B SECOND FLOOR,Residencies,Building,Inaccessible,FM ZONE 5,31.00,31.00,Residential,,0,0
+827,WOLFSON HALL-FLAT B FIRST FLOOR,Residencies,Building,Inaccessible,FM ZONE 5,28.00,28.00,Residential,,0,0
+828,WOLFSON HALL-FLAT B GROUND FLOOR,Residencies,Building,Inaccessible,FM ZONE 5,33.00,33.00,Residential,,0,0
+864,MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,"9,963.50","9,963.50",Residential,,0,0
+864_89,LG 1 15 SANDYFORD MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_84,G 2 17 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0,0,Residential,,1,0
+864_75,G 1 17 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0,0,Residential,,1,0
+864_74,G 1 15 SANDYFORD MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0,0,Residential,,1,0
+864_1,42005 10 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_2,42005 11 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_3,42005 12 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_4,42005 14 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_5,42005 15 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_7,42005 17 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_8,42005 19 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_10,42005 6 COOPERAGE P MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_11,42005 7 COOPERAGE P MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_12,42005 8 COOPERAGE P MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_13,42006 10 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_14,42006 11 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_15,42006 12 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_16,42006 14 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_17,42006 15 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_21,42006 19 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_22,42006 6 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_23,42006 7 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_24,42006 8 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_25,42007 10 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_26,42007 11 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_27,42007 12 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_28,42007 14 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_29,42007 15 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_33,42007 19 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_34,42007 6 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_35,42007 7 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_36,42007 8 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_37,42036 10 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_38,42036 11 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_39,42036 15 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0,0,Residential,,1,0
+864_43,42036 6 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0,0,Residential,,1,0
+864_44,42037 10 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0,0,Residential,,1,0
+864_45,42037 11 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0,0,Residential,,1,0
+864_46,42037 12 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_47,42037 14 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0,0,Residential,,1,0
+864_48,42037 15 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0,0,Residential,,1,0
+864_62,42038 17 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0,0,Residential,,1,0
+864_52,42037 19 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0,0,Residential,,1,0
+864_53,42037 6 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0,0,Residential,,1,0
+864_54,42037 7 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0,0,Residential,,1,0
+864_55,42037 8 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_56,42038 10 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_57,42038 11 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_58,42038 12 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_59,42038 14 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_60,42038 15 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_61,42038 15 SANDYFORD MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_64,42038 19 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_65,42038 6 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_66,42038 7 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_67,42038 8 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_69,G 1 10 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_70,G 1 11 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_71,G 1 12 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_72,G 1 14 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_73,G 1 15 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_50,42037 17 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_77,G 1 19 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_78,G 1 6 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_79,G 1 8 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_80,G 2 10 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_81,G 2 11 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_82,G 2 12 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_83,G 2 15 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_49,42037 15 SANDYFORD MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_86,G 2 6 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_87,G 2 7 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_88,G 2 8 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_303,FLAT 1+2/ 12 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864,FLAT 1+2/ 8 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,0,0
+864_41,42036 17 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_19,42006 17 SANDYFORD MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_40,42036 15 SANDYFORD MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_32,42007 17 SANDYFORD MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_31,42007 17 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_42,42036 17 SANDYFORD MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_30,42007 15 SANDYFORD MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_51,42037 17 SANDYFORD MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_20,42006 17 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_63,42038 17 SANDYFORD MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_18,42006 15 SANDYFORD MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_76,G 1 17 SANDYFORD MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_85,G 2 17 SANDYFORD MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864,42005 17 COOPERAGE MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,0,0
+864_90,LG 1 17 SANDYFORD MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_91,LG 2 17 SANDYFORD MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_6,42005 15 SANDYFORD MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+864_9,42005 17 SANDYFORD MACLAY RESIDENCES,Residencies,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,1,0
+878,CAIRNCROSS HOUSE,,Building,Inaccessible,FM ZONE 5,"3,826.00","3,826.00",Residential,,0,0
+880,GREAT GEORGE STREET 172 - FLAT 3/1 (TOP FLOOR FLAT),,Building,Inaccessible,FM ZONE 4,88.00,88.00,Residential,,1,0
+881,MURANO STREET-COMMON,,Building,Inaccessible,FM ZONE 5,924.12,924.12,Residential,,0,0
+882,MURANO STREET-GRAMPIAN HOUSE,,Building,Inaccessible,FM ZONE 5,"2,649.48","2,649.48",Residential,,0,0
+883,MURANO STREET-PENTLAND HOUSE,,Building,Inaccessible,FM ZONE 5,"2,649.48","2,649.48",Residential,,0,0
+884,MURANO STREET-OCHIL HOUSE,,Building,Inaccessible,FM ZONE 5,"2,649.48","2,649.48",Residential,,0,0
+885,MURANO STREET-LAMMERMUIR HOUSE,,Building,Inaccessible,FM ZONE 5,"1,043.25","1,043.25",Residential,,0,0
+886,MURANO STREET-MOORFOOT HOUSE,,Building,Inaccessible,FM ZONE 5,"2,079.00","2,079.00",Residential,,0,0
+887,MURANO STREET-CHEVIOT HOUSE,,Building,Inaccessible,FM ZONE 5,"3,974.88","3,974.88",Residential,,0,0
+888,MURANO STREET-LENNOX HOUSE,,Building,Inaccessible,FM ZONE 5,"1,917.18","1,917.18",Residential,,0,0
+889,MURANO STREET-LOMOND HOUSE,,Building,Inaccessible,FM ZONE 5,"2,622.48","2,622.48",Residential,,0,0
+890,MURANO STREET-CAMPSIE HOUSE,,Building,Inaccessible,FM ZONE 5,"1,893.32","1,893.32",Residential,,0,0
+891,MURANO STREET-SIDLAW HOUSE,,Building,Inaccessible,FM ZONE 5,"3,479.04","3,479.04",Residential,,0,0
+892,KELVINHAUGH ST 91,,Building,Inaccessible,FM ZONE 5,"16,776.00","16,776.00",Residential,,0,0
+893,KELVINHAUGH ST 85,,Building,Inaccessible,FM ZONE 5,,,Residential,,0,0
+894,KELVINHAUGH ST 77,,Building,Inaccessible,FM ZONE 5,,,Residential,,0,0
+895,KELVINHAUGH ST 69,,Building,Inaccessible,FM ZONE 5,,,Residential,,0,0
+896,KELVINHAUGH ST 61,,Building,Inaccessible,FM ZONE 5,,,Residential,,0,0
+897,KELVINHAUGH ST 53,,Building,Inaccessible,FM ZONE 5,,,Residential,,0,0
+898,KELVINHAUGH ST 45,,Building,Inaccessible,FM ZONE 5,,,Residential,,0,0
+899,KELVINHAUGH ST 27,,Building,Inaccessible,FM ZONE 5,,,Residential,,0,0
+900,KELVINHAUGH ST/3 PALMERSTON PLACE,,Building,Inaccessible,FM ZONE 5,,,Residential,,0,0
+901,KELVINHAUGH GATE 1,,Building,Accessible,FM ZONE 5,"2,022.44","2,022.44",Residential,,0,0
+902,KELVINHAUGH GATE 3,,Building,Inaccessible,FM ZONE 5,174.79,174.79,Residential,,0,0
+903,KELVINHAUGH GATE 5,,Building,Inaccessible,FM ZONE 5,873.08,873.08,Residential,,0,0
+904,KELVINHAUGH GATE 7,,Building,Inaccessible,FM ZONE 5,873.08,873.08,Residential,,0,0
+905,KELVINHAUGH GATE 9,,Building,Inaccessible,FM ZONE 5,873.08,873.08,Residential,,0,0
+906,BOATHOUSE - GLASGOW GREEN,,Building,Inaccessible,FM ZONE 5,865.44,917.37,Non-Residential,,0,0
+907,INOVO BUILDING,,Building,Non-Residential,FM ZONE 5,396.03,419.79,Non-Residential,,0,0
+909,SUERC AMS LAB,,Building,Accessible,FM ZONE 5,478.7,507.422,Non-Residential,,0,0
+910,LOANBANK QUADRANT 38 - FURNITURE STORE,Outlying Areas,Building,Accessible,FM ZONE 5,"2,746.53","2,911.32",Non-Residential,,1,0
+912,OLYMPIA BUILDING,,Building,Non-Residential,FM ZONE 5,725.06,768.56,Non-Residential,,0,0
+914,CRAIGTON ROAD 67 - STORE 3,,Building,Accessible,FM ZONE 5,"1,670.44","1,770.67",Non-Residential,,0,0
+915,CRAIGTON ROAD 67 - STORE 2,,Building,Accessible,FM ZONE 5,547.50,580.35,Non-Residential,,0,0
+916,STAFF BOWLING CLUB,,Building,Accessible,FM ZONE 5,180.00,190.80,Non-Residential,,1,0
+917,KELVIN HALL,,Building,Accessible,FM ZONE 1,"5,387.47","5,710.72",Non-Residential,,0,0
+918,SUERC BUILDING,,Building,Accessible,FM ZONE 5,2347.72,2488.5832,Non-Residential,,0,0
+920,NAVAL ARCHITECTURE BUILDING,,Building,Inaccessible,FM ZONE 5,"1,604.15","1,700.40",Non-Residential,,0,0
+921,ASTRONOMY BUILDING,,Building,Inaccessible,FM ZONE 5,665.03,704.93,Non-Residential,,0,0
+923,ARGYLL BUILDING WIND TUNNEL,,Building,Accessible,FM ZONE 5,"1,146.45","1,215.24",Non-Residential,,1,0
+924,KELVINHAUGH GATE 11,,Building,Accessible,FM ZONE 5,873.08,873.08,Residential,,0,0
+925,KELVINHAUGH GATE 15,,Building,Inaccessible,FM ZONE 5,,,Residential,,0,0
+926,KELVINHAUGH ST/GATE 115,,Building,Inaccessible,FM ZONE 5,,,Residential,,0,0
+927,KELVINHAUGH ST/GATE 117,,Building,Inaccessible,FM ZONE 5,,,Residential,,0,0
+928,KELVINHAUGH ST/GATE 119,,Building,Inaccessible,FM ZONE 5,,,Residential,,0,0
+929,KELVINHAUGH GATE 2,,Building,Inaccessible,FM ZONE 5,,,Residential,,0,0
+930,MILLPORT MARINE STATION,,Building,Inaccessible,FM ZONE 5,90.84,96.29,Non-Residential,,0,0
+935,POULTRY UNIT 2,,Building,Accessible,FM ZONE 5,24.50,25.97,Non-Residential,,0,0
+936,POULTRY UNIT 3,,Building,Accessible,FM ZONE 5,24.50,25.97,Non-Residential,,0,0
+937,POULTRY UNIT 4,,Building,Accessible,FM ZONE 5,24.50,25.97,Non-Residential,,0,0
+938,POULTRY UNIT 5,,Building,Accessible,FM ZONE 5,24.50,25.97,Non-Residential,,0,0
+939,COCHNO STORE 2,,Building,Accessible,FM ZONE 5,24.50,25.97,Non-Residential,,0,0
+944,BOATHOUSE-ROWARDENNAN,Outlying Areas,Building,Inaccessible,FM ZONE 5,39.20,39.20,Non-Residential,,1,0
+945,PETER MAITLAND BUILDING,Outlying Areas,Building,Accessible,FM ZONE 5,"1,206.79","1,279.20",Non-Residential,,0,0
+946,HARRY SLACK TEACHING BUILDING,Outlying Areas,Building,Accessible,FM ZONE 5,699.32,"12,166.00",Residential,,0,0
+947,BARLEY TOWER,,Building,Accessible,FM ZONE 5,15.60,16.54,Non-Residential,,0,0
+948,GRAIN TOWER 1,,Building,Accessible,FM ZONE 5,10.00,10.60,Non-Residential,akf,0,0
+949,GRAIN TOWER 2,,Building,Accessible,FM ZONE 5,10.00,10.60,Non-Residential,,0,0
+950,WEST LODGE,,Building,Inaccessible,FM ZONE 5,69.75,73.94,Non-Residential,,0,0
+951,METABOLISM HOUSE,,Building,Accessible,FM ZONE 5,140.00,148.40,Non-Residential,,0,0
+952,DIESEL STORAGE,,Building,Accessible,FM ZONE 5,6.00,6.36,Non-Residential,,0,0
+953,CATTLE COURTS 2,,Building,Accessible,FM ZONE 5,276.00,292.56,Non-Residential,Oil,0,0
+954,SHEEP BUILDING,,Building,Accessible,FM ZONE 5,211.34,224.02,Non-Residential,Oil,0,0
+955,COCHNO ESTATES OFFICE,,Building,Inaccessible,FM ZONE 5,24.50,25.97,Non-Residential,Oil,0,0
+956,STABLE BLOCK A,,Building,Accessible,FM ZONE 5,212.00,224.72,Non-Residential,Oil,0,0
+957,HAY BARN 1,,Building,Accessible,FM ZONE 5,83.20,88.19,Non-Residential,Oil,0,0
+958,HAY BARN 2,,Building,Accessible,FM ZONE 5,107.50,113.95,Non-Residential,,0,0
+959,CATTLE/STORE,,Building,Accessible,FM ZONE 5,177.80,188.47,Non-Residential,,0,0
+960,BYRE/LOOSEBOX/SHEEPSLATS/PREP.,,Building,Accessible,FM ZONE 5,451.40,478.48,Non-Residential,,0,0
+961,LABORATORY BLOCK,,Building,Accessible,FM ZONE 5,180.20,191.01,Non-Residential,Oil,0,0
+962,STOCKMAN`S HOUSE,,Building,Inaccessible,FM ZONE 5,66.50,70.49,Non-Residential,,0,0
+963,OBSERVATORY,,Building,Accessible,FM ZONE 5,65.00,68.90,Non-Residential,,0,0
+964,STABLE COURT (DERELICT),,Building,Accessible,FM ZONE 5,549.50,582.47,Non-Residential,,0,0
+965,BACK STABLE COURT (DERELICT),,Building,Accessible,FM ZONE 5,162.00,171.72,Non-Residential,,0,0
+967,SQUASH COURT,,Building,Inaccessible,FM ZONE 5,91.70,97.20,Non-Residential,,0,0
+968,EQUIPMENT STORE,,Building,Accessible,FM ZONE 5,33.40,35.40,Non-Residential,,0,0
+970,COCHNO HOUSE,,Building,Inaccessible,FM ZONE 5,981.55,"1,040.44",Non-Residential,,0,0
+971,POLYTUNNEL - SHEEP/CALVES,,Building,Accessible,FM ZONE 5,322.00,341.32,Non-Residential,,0,0
+972,POULTRY UNIT 1,,Building,Accessible,FM ZONE 5,42.80,45.37,Non-Residential,Oil,0,0
+973,SHEEP/CATTLE ACCOMMODATION,,Building,Accessible,FM ZONE 5,448.00,474.88,Non-Residential,,0,0
+974,HAY BARN 5,,Building,Accessible,FM ZONE 5,450.00,477.00,Non-Residential,,0,0
+975,STABLE BLOCK B,,Building,Accessible,FM ZONE 5,81.28,86.16,Non-Residential,,0,0
+976,HAY BARN 3,,Building,Accessible,FM ZONE 5,405.00,429.30,Non-Residential,,0,0
+977,GRANARY,,Building,Accessible,FM ZONE 5,140.10,148.51,Non-Residential,,0,0
+978,SILAGE BARN,,Building,Accessible,FM ZONE 5,122.80,130.17,Non-Residential,,0,0
+979,COCHNO STORE 1,,Building,Accessible,FM ZONE 5,24.50,25.97,Non-Residential,,0,0
+980,TEACHING BLOCK,,Building,Inaccessible,FM ZONE 5,24.50,25.97,Non-Residential,,0,0
+981,DAIRY COMPLEX/CATTLE CUBICLES,,Building,Accessible,FM ZONE 5,967.90,"1,025.97",Non-Residential,,0,0
+982,BULL PEN 2,,Building,Accessible,FM ZONE 5,41.90,44.41,Non-Residential,,0,0
+983,CATTLE COURTS AND BULL PEN 1,,Building,Accessible,FM ZONE 5,230.70,244.54,Non-Residential,,0,0
+984,CATTLE HANDING PEN,,Building,Accessible,FM ZONE 5,41.09,43.56,Non-Residential,,0,0
+985,LIVERY,,Building,Accessible,FM ZONE 5,314.00,332.84,Non-Residential,,0,0
+986,COCHNO OFFICE,,Building,Accessible,FM ZONE 5,33.10,35.09,Non-Residential,,0,0
+987,IMPLEMENT SHED,,Building,Accessible,FM ZONE 5,56.00,59.36,Non-Residential,,0,0
+988,GARAGES,,Building,Accessible,FM ZONE 5,45.00,47.70,Non-Residential,,0,0
+989,WEST MILL COTTAGE,,Building,Inaccessible,FM ZONE 5,77.00,77.00,Residential,Oil,0,0
+990,EAST MILL COTTAGE,,Building,Inaccessible,FM ZONE 5,77.00,77.00,Residential,,0,0
+991,LARGE ANIMAL ACCOMMODATION,,Building,Accessible,FM ZONE 5,480.00,508.80,Non-Residential,Oil,0,0
+992,AUCHINDUICH COTTAGE,,Building,Accessible,FM ZONE 5,88.29,88.29,Residential,,0,0
+993,SHEEP HANDLING/DIP TANK,,Building,Accessible,FM ZONE 5,326.20,345.77,Non-Residential,,0,0
+994,SLURRY TOWER,,Building,Accessible,FM ZONE 5,226.80,240.41,Non-Residential,,0,0
+995,SILAGE STORE (OPEN AREA),,Building,Accessible,FM ZONE 5,0.00,0.00,Non-Residential,,0,0
+996,CATTLE/SHEEP ACCOMMODATION 1,,Building,Accessible,FM ZONE 5,408.00,432.48,Non-Residential,,0,0
+997,CATTLE ACCOMMODATION 2,,Building,Accessible,FM ZONE 5,510.00,540.60,Non-Residential,,0,0
+998,TRACTOR SHED,,Building,Accessible,FM ZONE 5,208.00,220.48,Non-Residential,,0,0
+999,MUIRHOUSES FARM BUILDING,,Building,Accessible,FM ZONE 5,"1,200.00","1,200.00",Residential,Oil,0,0
+338_1,HILLHEAD STREET 50 - FLAT A,Gilmorehill,Building,Inaccessible,FM ZONE 3,208.48,220.99,Residential,,1,0
+338_2,HILLHEAD STREET 50 - FLAT B,Gilmorehill,Building,Inaccessible,FM ZONE 3,414.75,439.635,Residential,,0,0
+338_3,HILLHEAD STREET 50 - FLAT C,Gilmorehill,Building,Inaccessible,FM ZONE 3,410.23,434.84,Residential,,1,0
+340_1,GREAT GEORGE STREET 79 - FLAT A,,Building,Inaccessible,FM ZONE 3,98.85,104.78,Residential,,0,0
+340_2,GREAT GEORGE STREET 79 - FLAT B,,Building,Inaccessible,FM ZONE 3,65.99,69.95,Residential,,1,0
+340_3,GREAT GEORGE STREET 79 - FLAT C,,Building,Inaccessible,FM ZONE 3,47.94,50.82,Residential,,1,0
+341_1,GREAT GEORGE STREET 81A - TOP FLAT A,,Building,Inaccessible,FM ZONE 3,78.14,82.83,Residential,,0,0
+341_2,GREAT GEORGE STREET 81B - TOP FLAT B,,Building,Inaccessible,FM ZONE 3,100.60,100.60,Residential,,0,0
+437_1,HILLHEAD STREET 38 - FLAT A (1ST),Gilmorehill,Building,Inaccessible,FM ZONE 3,,,Residential,,0,0
+437_2,HILLHEAD STREET 38 - FLAT B (2ND),Gilmorehill,Building,Inaccessible,FM ZONE 3,,,Residential,,0,0
+437_3,HILLHEAD STREET 38 - FLAT C (3RD),Gilmorehill,Building,Inaccessible,FM ZONE 3,,,Residential,,0,0
+811_1,QUEEN MARGARET HALL - BLOCK 1,,Building,Accessible,FM ZONE 5,,,Residential,,0,0
+811_10,QUEEN MARGARET HALL - BLOCK 10,,Building,Accessible,FM ZONE 5,,,Residential,,0,0
+811_11,QUEEN MARGARET HALL - BLOCK 11,,Building,Accessible,FM ZONE 5,,,Residential,,0,0
+811_12,QUEEN MARGARET HALL - BLOCK 12,,Building,Accessible,FM ZONE 5,,,Residential,,0,0
+811_2,QUEEN MARGARET HALL - BLOCK 2,,Building,Accessible,FM ZONE 5,,,Residential,,0,0
+811_3,QUEEN MARGARET HALL - BLOCK 3,,Building,Accessible,FM ZONE 5,,,Residential,,0,0
+811_4,QUEEN MARGARET HALL - BLOCK 4,,Building,Accessible,FM ZONE 5,,,Residential,,0,0
+811_5,QUEEN MARGARET HALL - BLOCK 5,,Building,Accessible,FM ZONE 5,,,Residential,,0,0
+811_6,QUEEN MARGARET HALL - BLOCK 6,,Building,Accessible,FM ZONE 5,,,Residential,,0,0
+811_7,QUEEN MARGARET HALL - BLOCK 7,,Building,Accessible,FM ZONE 5,,,Residential,,0,0
+811_8,QUEEN MARGARET HALL - BLOCK 8,,Building,Accessible,FM ZONE 5,,,Residential,,0,0
+811_9,QUEEN MARGARET HALL - BLOCK 9,,Building,Accessible,FM ZONE 5,,,Residential,,0,0
+818_1,WINTON DRIVE 24,,Building,Inaccessible,FM ZONE 5,"4,398.00","4,398.00",Residential,,0,0
+818_2,WINTON DRIVE 26,,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,0,0
+818_3,WINTON DRIVE 28,,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,0,0
+818_4,WINTON DRIVE 30,,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,0,0
+820_1,LISTER HOUSE EAST,,Building,Inaccessible,FM ZONE 5,"2,090.00","2,090.00",Residential,,1,0
+820_2,LISTER HOUSE WEST,,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,0,0
+864-15S,MACLAY SANDYFORD STREET 15,,Building,Inaccessible,FM ZONE 5,0.00,0.00,Residential,,0,0
+864-17S,MACLAY SANDYFORD STREET 17,,Building,Inaccessible,FM ZONE 5,0,0,Residential,,0,0
+B01,BERKELEY SQUARE PAVILION 3,,Building,Accessible,FM ZONE 5,1622.16,1719.4896,Non-Residential,,0,0
+B02,BERKELEY SQUARE PAVILION 4,,Building,Accessible,FM ZONE 5,"1,602.58","1,698.73",Non-Residential,,0,0
+C01,RUTHERFORD/MCCOWAN BUILDING,,Building,Accessible,FM ZONE 5,"2,983.72","3,162.74",Non-Residential,,0,0
+C04,BROWNE HOUSE,,Building,Inaccessible,FM ZONE 5,325.04,344.54,Non-Residential,,0,0
+C05,DUDGEON HOUSE,,Building,Inaccessible,FM ZONE 5,0.00,0.00,Non-Residential,,0,0
+C06,MAXWELL HOUSE,,Building,Inaccessible,FM ZONE 5,0.00,0.00,Non-Residential,,0,0
+D01,DENTAL HOSPITAL (OLD BUILDING),,Building,Accessible, ,"1,701.33","1,803.41",Non-Residential,,0,0
+D02,DENTAL HOSPITAL (NEW BUILDING),,Building,Accessible, ,2141.89,2270.4034,Non-Residential,,0,0
+G03,NHS PRIMARY SERVICES HEADQUARTERS-GARTNAVEL ROYAL,,Building,Accessible, ,120.42,127.65,Non-Residential,,0,0
+G07,PAUL O GORMAN BUILDING,,Building,Accessible, ,538.62,570.94,Non-Residential,,0,0
+G09,BEATSON WEST OF SCOTLAND CANCER CENTRE,,Building,Accessible, ,47.08,49.90,Non-Residential,,0,0
+H01,HAMPDEN SPORTS CLINIC,,Building,Accessible,FM ZONE 5,0.00,0.00,Non-Residential,,0,0
+K01,KIRKLEE ALLOTMENTS-KIRKLEE RD/WYDHAM ST-G12 0SR,,Land,Accessible,FM ZONE 5,0.00,0.00,Non-Residential,,0,0
+P01,PARTICK BURGH HALL,,Building,Accessible,FM ZONE 5,0.00,0.00,Non-Residential,,0,0
+R02,NEW LISTER BUILDING GRI,,Building,Accessible, ,"4,504.36","4,774.62",Non-Residential,,0,0
+R04,CENTRAL BLOCK OFFICES GRI (WARD 14),,Building,Accessible, ,0.00,0.00,Non-Residential,,0,0
+R05,PRINCESS ROYAL MATERNITY HOSPITAL GRI,,Building,Accessible, ,0.00,0.00,Non-Residential,,0,0
+S01,NEUROLOGY BLOCK QEUH,,Building,Accessible, ,0,0,Non-Residential,,0,0
+S02,NEUROLOGICAL SCIENCE INSTITUTE QEUH,,Building,Accessible, ,933,988.98,Non-Residential,,0,0
+S04,SPINAL INJURIES RESEARCH UNIT QEUH,,Building,Accessible, ,156.2,165.572,Non-Residential,,0,0
+S06,LAB MEDICINE BUILDING QEUH,,Building,Accessible, ,682.1,723.026,Non-Residential,,0,0
+S07,QUEEN ELIZABTH TLC - STRATIFIED MEDICINE SCOTLAND,,Building,Accessible, ,"5,854.76","6,206.05",Non-Residential,Recharged,0,0
+S09,ICE BUILDING (IMAGING CENTRE OF EXCELLENCE) QEUH,,Building,Accessible, ,"4,716.13","4,999.10",Non-Residential,Recharged,1,0
+S10,NHS OFFICE BLOCK QEUH,,Building,Accessible, ,591.71,627.21,Non-Residential,,0,0
+S11,SIT AT NANYANG POLYTECHNIC CAMPUS,,Building,Accessible,FM ZONE 5,0.00,0.00,Non-Residential,,0,0
+SE1,SEC - SCOTTISH EVENT CAMPUS,,Building,Accessible,FM ZONE 5,0.00,0.00,Non-Residential,,0,0
+T01,TAY HOUSE,,Building,Accessible,FM ZONE 5,"2,925.96","3,101.52",Non-Residential,,0,0
+W00,INFRASTRUCTURE ASSETS,,Building,Accessible,FM ZONE 1,0.00,0.00,Non-Residential,,0,0
+W01,MCGREGOR BUILDING-OLD WING,,Building,Inaccessible,FM ZONE 1,"1,598.37","1,694.27",Non-Residential,,0,0
+W03,OUTPATIENTS BUILDING,,Building,Inaccessible,FM ZONE 1,"3,112.00","3,112.00",Non-Residential,,0,0
+W06,TENNENT INSTITUTE,,Building,Inaccessible,FM ZONE 1,"1,971.00","1,971.00",Non-Residential,,0,0
+W08,ALEXANDER ELDER MEMORIAL CHAPEL,,Building,Inaccessible,FM ZONE 1,217,217,Non-Residential,,0,0
+W16,RADIONUCLIDE DISPENSARY,,Building,Accessible, ,725.00,725.00,Non-Residential,,0,0
+W19,CLARICE PEARS SHW BUILDING,Gilmorehill,Building,Accessible,FM ZONE 1,"7,521.40","7,972.68",Non-Residential,DHN,2,1
+W20,PHARMACY BUILDING,Gilmorehill,Building,Accessible,FM ZONE 1,"1,190.00","1,190.00",Non-Residential,,1,0
+W22,ASBS PGT BUILDING,Gilmorehill,Building,Accessible,FM ZONE 1,"10,771.00","11,417.00",Non-Residential,DHN,2,1
+W23,MATHS MODULAR BUILDING,Gilmorehill,Building,Accessible,FM ZONE 1,"3,370.09","3,572.30",Non-Residential,,0,0
+W25,MAZUMDAR SHAW ADVANCED RESEARCH CENTRE,Gilmorehill,Building,Accessible,FM ZONE 1,"15,310.45","16,229.08",Non-Residential,DHN,2,1
+W28,INNOVATION CENTRE-MODULAR BUILDING,,Building,Accessible,FM ZONE 1,547.40,580.24,Non-Residential,,0,0
+Y01,WEST GLASGOW AMBULATORY CARE - MAIN HOSPITAL BLOCK,,Building,Accessible, ,119.04,126.18,Non-Residential,,1,1

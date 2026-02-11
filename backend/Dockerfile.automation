@@ -1,0 +1,15 @@
+FROM python:3.12-slim
+
+WORKDIR /code
+
+# Copy and install dependencies
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy the app code
+COPY app ./app
+
+# msal_cache.bin is mounted as a volume, not copied
+# config.cfg is mounted as a volume, not copied
+
+CMD ["python", "-m", "app.automation.retrieve_csvs"]

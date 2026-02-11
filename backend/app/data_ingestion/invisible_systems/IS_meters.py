@@ -1,0 +1,22 @@
+meters = {
+    # 'BRC':'279781',
+    ('Davidson Building','M089'):'135012',
+    # 'West Medical':'135005',
+    # 'CCNI':'54411',
+    # 'Davidson Total':'40973',
+    # 'West Medical Meter':'137640',
+    ('James Watt South','M072'):'137579',
+    ('Main Building 1','M072'):'356721',
+    ('Main Building 2','M076'):'356748',
+    ('Geography','M077'):'356802',
+    ('Main Building Chaplain','M078'):'356775',
+    ('Kelvin Switchgear 1','M081'):'135138',
+    ('Kelvin Switchgear 2','M082'):'135125',
+    ('Joseph Black Main Incomer 1','M085'):'135190',
+    ('Joseph Black Main Incomer 2','M086'):'135203',
+    ('Graham Kerr','M088'):'134962',
+    #('Central Research Facility','M090'):'54453',
+    ('Stevenson Building','M096'):'134883',
+    ('Wolfson Link Building','M091'):'135177',
+    #'Wolfson Link LV Section Board':'135164'
+}
