@@ -18,6 +18,6 @@ Run chmod +x setup.sh to make the file executable
 Now every time you run ./setup.sh from root directory, docker-compose.yml will set up the database, frontend and email automation. The next lines in the setup script populate the database with data by running 
 - docker compose exec backend python -m app.database.populate
 
-Before starting data reading. Please go into backend/app/files and delete the temp.txt from each of the provider folders. I.e BMS, Invisible, Meterology, Total and Trend.
+Before starting data reading. Please go into backend/app/files and delete the .gitkeep from each of the provider folders. I.e BMS, Invisible, Meterology, Total and Trend.
 - docker compose exec backend python -m app.database.read
 .read will also activate automating data insertion into the database, after it is retrieved
